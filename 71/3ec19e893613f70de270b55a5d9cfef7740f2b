@@ -1,0 +1,19 @@
+README.md
+  s_fd68a1ebeb5e61::t_47dcd05ca475bd 16,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "713ec19e893613f70de270b55a5d9cfef7740f2b",
+  "prompts": {},
+  "sessions": {
+    "s_fd68a1ebeb5e61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8edeebca-837b-455a-8c4a-181addd4da2a",
+        "model": "unknown"
+      },
+      "human_author": "Nataliia <nataliia@slateteams.com>"
+    }
+  }
+}
