@@ -1,0 +1,19 @@
+notes.js
+  s_fd68a1ebeb5e61::t_dc1939319ff14a 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "16d8a6925a5a6a8235aed16dbbdb708bbd26347a",
+  "prompts": {},
+  "sessions": {
+    "s_fd68a1ebeb5e61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8edeebca-837b-455a-8c4a-181addd4da2a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Nataliia <nataliia@slateteams.com>"
+    }
+  }
+}
